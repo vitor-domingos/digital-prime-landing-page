@@ -1,0 +1,285 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Troquei para Montserrat para mudar o desenho das letras */
+    font-family: 'Montserrat', sans-serif; 
+    line-height: 1.6;
+    color: #1e293b; /* Cinza azulado escuro */
+    background-color: #f8fafc; 
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Tipografia */
+h1, h2 {
+    margin-bottom: 1rem;
+    color: #1e1b4b; /* Roxo bem escuro */
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center; 
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+/* Detalhe visual sob o H2 */
+h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: #6366f1;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #6366f1; 
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+/* Botões Modernizados */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px; /* Mais arredondado */
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    margin: 8px;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #6366f1; /* Roxo Indigo */
+    color: #fff !important;
+    box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.4);
+}
+
+.btn-primary:hover {
+    background-color: #4f46e5; 
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.5);
+}
+
+.btn-secondary {
+    background-color: #ffffff; 
+    color: #4338ca; 
+    border: 2px solid #e0e7ff; 
+}
+
+.btn-secondary:hover {
+    background-color: #f5f3ff;
+    border-color: #6366f1;
+    transform: translateY(-3px);
+}
+
+.btn-large {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+}
+
+.button-subtext {
+    font-size: 0.85rem;
+    color: #94a3b8; /* Cinza claro */
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem; 
+}
+
+/* Hero Section - Nova Cor de Fundo */
+.hero-section {
+    background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%); 
+    color: #1e1b4b;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-section .subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 2.5rem;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #475569;
+}
+
+.hero-image img {
+    height: auto; 
+    width: 50%; 
+    max-width: 500px;
+    margin: 2rem auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Feature Sections */
+.feature-section {
+    padding: 80px 0;
+    text-align: center; 
+}
+
+.benefits-list {
+    list-style: none; 
+    padding: 0;
+    margin-top: 2rem;
+    text-align: left; 
+    display: inline-block; 
+    max-width: 600px; 
+}
+
+.benefits-list li {
+    margin-bottom: 1.2rem;
+    padding-left: 35px;
+    position: relative;
+    font-weight: 500;
+}
+
+/* Checkmark com a nova cor Esmeralda */
+.benefits-list li::before {
+    content: '✦'; 
+    color: #10b981; 
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}
+
+.icon img {
+    width: 8rem;
+    height: auto;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+.alt-background {
+    background-color: #ffffff; 
+}
+
+/* Success Stories - Cards Modernos */
+.story {
+    background-color: #fff; 
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); 
+    flex-basis: calc(50% - 2rem);
+    min-width: 300px; 
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.story:hover {
+    transform: scale(1.02);
+}
+
+.story-image-placeholder {
+    width: 80px;         /* Tamanho fixo para o container */
+    height: 80px;
+    background-color: #000; /* Fundo preto para combinar com o logo */
+    border-radius: 50%;
+    overflow: hidden;    /* Corta o que sobrar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #6366f1; /* Borda elegante para destacar */
+}
+
+.story-image-placeholder img {
+    width: 100%;         /* Faz a imagem ocupar o espaço do círculo */
+    height: 100%;
+    object-fit: contain; /* ESSENCIAL: Mantém a proporção sem cortar ou esticar */
+    padding: 5px;        /* Dá um respiro para o logo não encostar na borda */
+}
+
+/* Call to Action - Escuro e Profissional */
+.cta-section {
+    background-color: #1e1b4b; /* Deep Purple */
+    color: #f8fafc; 
+    padding: 80px 0;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: #fff; 
+}
+
+.cta-section h2::after {
+    background: #10b981; /* Detalhe verde no fundo escuro */
+}
+
+/* Footer - Limpo e Elegante */
+.site-footer {
+    background-color: #0f172a; 
+    color: #94a3b8; 
+    text-align: center;
+    padding: 50px 0;
+    font-size: 0.9rem;
+}
+
+.site-footer a.footer-privacy {
+    color: #10b981;
+    font-weight: bold;
+}
+
+.site-footer .footer-paragraph {
+    color: #ffffff;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+.credits .footer-credits {
+    color: #6366f1;
+    margin-top: 20px;
+}
+
+.credits a {
+    color: #cbd5e1;
+    font-size: 0.8rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    .hero-image img { width: 80%; }
+    .story { flex-basis: 100%; }
+}
+
+/* Animações */
+.fade-in-section {
+    opacity: 0; 
+    transform: translateY(30px); 
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.fade-in-section.is-visible {
+    opacity: 1; 
+    transform: translateY(0); 
+}
